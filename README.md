@@ -18,7 +18,6 @@ The final analytical dataset contains 829,576 package-month observations, repres
 | Cleaning_Prepping.R | Data cleaning, integration, and preparation    |
 | modeling.R          | Exploratory analysis, modeling, and evaluation |
 | app.R               | Interactive Shiny application                  |
-| report.Rmd          | Supplementary analysis and interpretation      |
 | report.docx         | Formatted supplementary report                 |
 | Poster.pdf          | Final project poster                           |
 | data/               | Data and supporting application files          |
