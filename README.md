@@ -127,7 +127,7 @@ The supplementary report provides additional documentation of analytical decisio
 
 The original NADAC and historical FDA datasets are stored in Google Drive because they exceed GitHub's file upload limits.
 
-[[Download the complete project and raw data]]([url](https://drive.google.com/drive/folders/1yWJNrnbdbEkVP5Yfs8mKJoqWrX3s6dfC?usp=drive_link))
+[Download the complete project and raw data](https://drive.google.com/drive/folders/1yWJNrnbdbEkVP5Yfs8mKJoqWrX3s6dfC?usp=drive_link)
 
 To reproduce the analysis from the original data, download the `raw` folder and place it inside the repository's `data` folder, preserving the original folder structure.
 
