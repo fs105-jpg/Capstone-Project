@@ -121,3 +121,14 @@ Data file: [showmydata_2.csv](data/showmydata_2.csv)
 The analysis uses a chronological training, validation, and testing split. Random seeds are specified for randomized modeling and sampling procedures.
 
 The supplementary report provides additional documentation of analytical decisions, model performance, uncertainty, and limitations.
+
+
+## Raw Data Access
+
+The original NADAC and historical FDA datasets are stored in Google Drive because they exceed GitHub's file upload limits.
+
+[[Download the complete project and raw data]]([url](https://drive.google.com/drive/folders/1yWJNrnbdbEkVP5Yfs8mKJoqWrX3s6dfC?usp=drive_link))
+
+To reproduce the analysis from the original data, download the `raw` folder and place it inside the repository's `data` folder, preserving the original folder structure.
+
+The processed datasets are included in this repository, allowing users to run the modeling script and Shiny application without downloading the raw data.
